@@ -1,2 +1,2 @@
-# meu-primeiro-repo
-Aprendendo GitHub
+# Meu primeiro repositório
+Estou aprendendo **GitHub**!
